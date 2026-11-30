@@ -64,29 +64,7 @@ https://gurgaonrealestateapp.streamlit.app/
 
 - Visualization: Plotly, Matplotlib, Seaborn
 
-## 🔧 Local Setup
-
-### Clone the repo:
-
-git clone [https://github.com/Ashutosh-Rana111/Gurgaon_Real_Estate_App.git](https://github.com/Ashutosh-Rana111/Gurgaon_Real_Estate_App.git)
-
-
-### Install dependencies:
-
-pip install -r requirements.txt
-
-
-### Set up API Key:
-Create a `.streamlit/secrets.toml` file and add:
-
-GEMINI_API_KEY = "your_google_api_key"
-
-
-### Run the app:
-
-streamlit run Gurgaon_Price_Predictor.py
-
 
 ## 👨‍💻 Author
 
-#### Ashutosh  B.Tech Computer Science [www.linkedin.com/in/ashutosh-rana-7258432a7]
+#### Animesh  B.Tech Computer Science
