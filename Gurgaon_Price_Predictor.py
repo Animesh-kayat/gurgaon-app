@@ -36,4 +36,4 @@ This platform helps you navigate the dynamic real estate market of Gurgaon using
 """)
 
 st.markdown("---")
-st.info("Built by Ashutosh | Powered by Machine Learning, GenAI & Streamlit")
+st.info("Built by Animesh | Powered by Machine Learning & Streamlit")
